@@ -13,21 +13,21 @@ Hey there! I'm an engineering student, and this is a project I've been working o
 
 ## Potential Missing Parts & Future Work
 ### Search Completion: 
-Implement functionality to trigger and complete the search after entering all criteria.
+> Implement functionality to trigger and complete the search after entering all criteria.
 ### Pagination Handling: 
-Navigate through multiple pages of search results, if available.
+> Navigate through multiple pages of search results, if available.
 ### Data Extraction: 
-Extract property details such as price, location, amenities, and more from the search results.
+> Extract property details such as price, location, amenities, and more from the search results.
 ### Google Maps Integration: 
-Integrate with the Google Maps API to fetch location-related details for each property.
+> Integrate with the Google Maps API to fetch location-related details for each property.
 ### ChatGPT Integration: 
-Analyze property descriptions using ChatGPT or similar APIs to extract more insights.
+> Analyze property descriptions using ChatGPT or similar APIs to extract more insights.
 ### Data Storage: 
-Save the extracted property details to a database or another Excel file.
+> Save the extracted property details to a database or another Excel file.
 ### Error Handling: 
-Implement mechanisms to handle scenarios like no results found, CAPTCHA challenges, or unexpected website layout changes.
+> Implement mechanisms to handle scenarios like no results found, CAPTCHA challenges, or unexpected website layout changes.
 ### Notifications: 
-Implement a system to notify users about the results or any issues encountered during the search.
+> Implement a system to notify users about the results or any issues encountered during the search.
 
 ## Getting Started
 1. To run the project, make sure you have the required packages installed. 
@@ -35,4 +35,4 @@ Implement a system to notify users about the results or any issues encountered d
 3. Once set up, execute the main script to start the search process.
 
 ## Contribution & Feedback
-Being an computer engineering student, I'm always eager to learn and improve! If you have any suggestions, feedback, or would like to contribute to this project, please raise an issue or create a pull request. Let's make this system even better together!
+> Being an computer engineering student, I'm always eager to learn and improve! If you have any suggestions, feedback, or would like to contribute to this project, please raise an issue or create a pull request. Let's make this system even better together!
