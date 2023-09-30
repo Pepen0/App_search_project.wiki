@@ -5,11 +5,11 @@ Hey there! I'm an engineering student, and this is a project I've been working o
 
 ## Current Functionality
 ### Criteria Extraction: 
-The system reads search criteria (like location, price range, and property type) from an Excel file.
+> The system reads search criteria (like location, price range, and property type) from an Excel file.
 ### Website Interaction: 
-Using Selenium, the system interacts with a property listing website, filling in the search criteria.
+> Using Selenium, the system interacts with a property listing website, filling in the search criteria.
 ### Search Execution: 
-The system initiates the search based on the entered criteria.
+> The system initiates the search based on the entered criteria.
 
 ## Potential Missing Parts & Future Work
 ### Search Completion: 
