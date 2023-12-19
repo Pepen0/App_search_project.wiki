@@ -28,11 +28,16 @@ Hey there! I'm an engineering student, and this is a project I've been working o
 > Implement mechanisms to handle scenarios like no results found, CAPTCHA challenges, or unexpected website layout changes.
 ### Notifications: 
 > Implement a system to notify users about the results or any issues encountered during the search.
+### Code Modularity:
+> Implement the code in multiple sub-component instead of a single super code block
+## Requirement file
+> Implement a requirements.txt file to guide user on instalation
 
 ## Getting Started
-1. To run the project, make sure you have the required packages installed. 
-2. You can use the requirements.txt file (coming soon!) to install them. 
-3. Once set up, execute the main script to start the search process.
+1. Lookup the [[GitHub](https://github.com/Pepen0/App_search_project/tree/main)](https://github.com/Pepen0/App_search_project/tree/main)
+2. To run the project, make sure you have the required packages installed.
+3. You can use the requirements.txt file (coming soon!) to install them.
+4. Once set up, execute the main script to start the search process.
 
 ## Contribution & Feedback
 > Being an computer engineering student, I'm always eager to learn and improve! If you have any suggestions, feedback, or would like to contribute to this project, please raise an issue or create a pull request. Let's make this system even better together!
